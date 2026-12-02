@@ -48,7 +48,9 @@
     "title:product director",
     "title:principal solutions engineer",
     "title:senior product manager - cards",
-    "title:senior product manager - payments acceptance (merchant of record)"
+    "title:senior product manager - payments acceptance (merchant of record)",
+    "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
+    "title:salesforce engineer"
   ],
   "xendit": [
     "https://job-boards.greenhouse.io/xendit/jobs/7813420003",
@@ -99,7 +101,9 @@
     "title:product director",
     "title:principal solutions engineer",
     "title:senior product manager - cards",
-    "title:senior product manager - payments acceptance (merchant of record)"
+    "title:senior product manager - payments acceptance (merchant of record)",
+    "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
+    "title:salesforce engineer"
   ],
   "co-123": [
     "https://remoteOK.com/remote-jobs/remote-senior-react-full-stack-developer-lemon-io-1137475",
@@ -1119,5 +1123,21 @@
     "title:federal business development director",
     "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
     "title:appointment setter"
+  ],
+  "co-192": [
+    "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
+    "title:support engineer"
+  ],
+  "euler": [
+    "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
+    "title:support engineer"
+  ],
+  "co-193": [
+    "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
+    "title:market specialist"
+  ],
+  "quinto": [
+    "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
+    "title:market specialist"
   ]
 }

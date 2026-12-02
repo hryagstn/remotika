@@ -8,17 +8,12 @@
     "industry": null,
     "verifiedIndonesianCount": 6,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-01T17:21:15.380Z",
+    "lastVerifiedAt": "2026-12-02T22:41:09.532Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
         "title": "Customer Success Manager (ID/MY)",
         "url": "https://job-boards.greenhouse.io/xendit/jobs/8201138003",
-        "tags": []
-      },
-      {
-        "title": "FinOps Recons Associate",
-        "url": "https://job-boards.greenhouse.io/xendit/jobs/8034310003",
         "tags": []
       },
       {
@@ -29,6 +24,11 @@
       {
         "title": "Product Manager - Developer Experience",
         "url": "https://job-boards.greenhouse.io/xendit/jobs/7992374003",
+        "tags": []
+      },
+      {
+        "title": "Salesforce Engineer",
+        "url": "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
         "tags": []
       },
       {
@@ -148,7 +148,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-01T17:21:19.987Z",
+    "lastVerifiedAt": "2026-12-02T22:41:14.055Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -172,7 +172,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-01T17:21:36.986Z",
+    "lastVerifiedAt": "2026-12-02T22:41:30.216Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -207,7 +207,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-01T17:21:55.520Z",
+    "lastVerifiedAt": "2026-12-02T22:41:47.047Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -242,7 +242,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-01T17:22:03.679Z",
+    "lastVerifiedAt": "2026-12-02T22:41:53.974Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -376,6 +376,69 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
+    "scope": "global"
+  },
+  {
+    "id": "co-192",
+    "name": "EULER",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "euler",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-02T22:58:54.322Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Support Engineer",
+        "url": "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
+        "tags": [
+          "customer support"
+        ],
+        "location": "Worldwide"
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-193",
+    "name": "Quinto",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "quinto",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-02T22:58:55.489Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Market Specialist",
+        "url": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
+        "tags": [
+          "other",
+          "analyst",
+          "crypto",
+          "finance",
+          "remote",
+          "remote work",
+          "part time",
+          "education"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "quintoltd.com",
     "scope": "global"
   }
 ]
