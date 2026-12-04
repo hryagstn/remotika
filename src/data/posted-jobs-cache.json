@@ -50,7 +50,9 @@
     "title:senior product manager - cards",
     "title:senior product manager - payments acceptance (merchant of record)",
     "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
-    "title:salesforce engineer"
+    "title:salesforce engineer",
+    "https://job-boards.greenhouse.io/xendit/jobs/8223111003",
+    "title:senior merchant underwriting analyst"
   ],
   "xendit": [
     "https://job-boards.greenhouse.io/xendit/jobs/7813420003",
@@ -103,7 +105,9 @@
     "title:senior product manager - cards",
     "title:senior product manager - payments acceptance (merchant of record)",
     "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
-    "title:salesforce engineer"
+    "title:salesforce engineer",
+    "https://job-boards.greenhouse.io/xendit/jobs/8223111003",
+    "title:senior merchant underwriting analyst"
   ],
   "co-123": [
     "https://remoteOK.com/remote-jobs/remote-senior-react-full-stack-developer-lemon-io-1137475",
@@ -1126,11 +1130,15 @@
   ],
   "co-192": [
     "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
-    "title:support engineer"
+    "title:support engineer",
+    "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
+    "title:account executive"
   ],
   "euler": [
     "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
-    "title:support engineer"
+    "title:support engineer",
+    "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
+    "title:account executive"
   ],
   "co-193": [
     "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
@@ -1139,5 +1147,45 @@
   "quinto": [
     "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
     "title:market specialist"
+  ],
+  "co-194": [
+    "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
+    "title:freelance av qc technician"
+  ],
+  "wordbank": [
+    "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
+    "title:freelance av qc technician"
+  ],
+  "co-195": [
+    "https://remoteOK.com/remote-jobs/remote-sales-representative-veta-virtual-1138440",
+    "title:sales representative"
+  ],
+  "veta-virtual": [
+    "https://remoteOK.com/remote-jobs/remote-sales-representative-veta-virtual-1138440",
+    "title:sales representative"
+  ],
+  "co-196": [
+    "https://remoteOK.com/remote-jobs/remote-paid-media-strategist-google-li-properexpression-1138437",
+    "title:paid media strategist: google & li"
+  ],
+  "properexpression": [
+    "https://remoteOK.com/remote-jobs/remote-paid-media-strategist-google-li-properexpression-1138437",
+    "title:paid media strategist: google & li"
+  ],
+  "co-197": [
+    "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
+    "title:cyber support analyst"
+  ],
+  "spirit-omega-inc": [
+    "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
+    "title:cyber support analyst"
+  ],
+  "co-198": [
+    "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
+    "title:senior associate people team"
+  ],
+  "coefficient-giving": [
+    "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
+    "title:senior associate people team"
   ]
 }
