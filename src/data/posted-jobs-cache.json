@@ -52,7 +52,8 @@
     "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
     "title:salesforce engineer",
     "https://job-boards.greenhouse.io/xendit/jobs/8223111003",
-    "title:senior merchant underwriting analyst"
+    "title:senior merchant underwriting analyst",
+    "https://job-boards.greenhouse.io/xendit/jobs/8043813003"
   ],
   "xendit": [
     "https://job-boards.greenhouse.io/xendit/jobs/7813420003",
@@ -107,7 +108,8 @@
     "https://job-boards.greenhouse.io/xendit/jobs/8221923003",
     "title:salesforce engineer",
     "https://job-boards.greenhouse.io/xendit/jobs/8223111003",
-    "title:senior merchant underwriting analyst"
+    "title:senior merchant underwriting analyst",
+    "https://job-boards.greenhouse.io/xendit/jobs/8043813003"
   ],
   "co-123": [
     "https://remoteOK.com/remote-jobs/remote-senior-react-full-stack-developer-lemon-io-1137475",
@@ -1068,7 +1070,9 @@
     "https://remoteOK.com/remote-jobs/remote-advanced-practice-provider-virtual-urgent-care-oscar-health-1137968",
     "title:advanced practice provider - virtual urgent care",
     "https://remoteOK.com/remote-jobs/remote-associate-payment-integrity-oscar-health-1138090",
-    "title:associate, payment integrity"
+    "title:associate, payment integrity",
+    "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
+    "title:member & provider care specialist"
   ],
   "co-500": [
     "https://remoteOK.com/remote-jobs/remote-sr-security-operations-manager-carrot-1137930",
@@ -1100,7 +1104,9 @@
   ],
   "healthie": [
     "https://remoteOK.com/remote-jobs/remote-private-practice-enablement-specialist-pst-healthie-1137952",
-    "title:private practice enablement specialist (pst)"
+    "title:private practice enablement specialist (pst)",
+    "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+    "title:staff engineer, mobile"
   ],
   "co-503": [
     "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-arbor-education-1137865",
@@ -1187,5 +1193,55 @@
   "coefficient-giving": [
     "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
     "title:senior associate people team"
+  ],
+  "co-199": [
+    "https://remoteOK.com/remote-jobs/remote-private-practice-enablement-specialist-pst-healthie-1137952",
+    "title:private practice enablement specialist (pst)",
+    "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+    "title:staff engineer, mobile"
+  ],
+  "co-200": [
+    "https://remoteOK.com/remote-jobs/remote-physician-assistant-virtual-health-assessment-oscar-health-1137938",
+    "title:physician assistant - virtual health assessment",
+    "https://remoteOK.com/remote-jobs/remote-physician-virtual-urgent-care-part-time-oscar-health-1137937",
+    "title:physician - virtual urgent care (part-time)",
+    "https://remoteOK.com/remote-jobs/remote-manager-network-contracting-southeast-region-oscar-health-1137925",
+    "title:manager, network contracting (southeast region)",
+    "https://remoteOK.com/remote-jobs/remote-1099-bilingual-np-pa-virtual-urgent-care-oscar-health-1137969",
+    "title:1099 bilingual np/pa - virtual urgent care",
+    "https://remoteOK.com/remote-jobs/remote-advanced-practice-provider-virtual-urgent-care-oscar-health-1137968",
+    "title:advanced practice provider - virtual urgent care",
+    "https://remoteOK.com/remote-jobs/remote-associate-payment-integrity-oscar-health-1138090",
+    "title:associate, payment integrity",
+    "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
+    "title:member & provider care specialist"
+  ],
+  "co-201": [
+    "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+    "title:technical consultant business central mid market",
+    "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+    "title:technical consultant s 4hana enterprise"
+  ],
+  "ramp": [
+    "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+    "title:technical consultant business central mid market",
+    "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+    "title:technical consultant s 4hana enterprise"
+  ],
+  "co-202": [
+    "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+    "title:ai marketer"
+  ],
+  "sermo": [
+    "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+    "title:ai marketer"
+  ],
+  "co-203": [
+    "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+    "title:staff software engineer"
+  ],
+  "freenome": [
+    "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+    "title:staff software engineer"
   ]
 }

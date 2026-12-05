@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 6,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-04T01:58:51.363Z",
+    "lastVerifiedAt": "2026-12-05T08:59:27.672Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -153,7 +153,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-04T01:58:55.543Z",
+    "lastVerifiedAt": "2026-12-05T08:59:31.806Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -177,7 +177,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-04T01:59:11.580Z",
+    "lastVerifiedAt": "2026-12-05T08:59:47.650Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -212,7 +212,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-04T01:59:28.305Z",
+    "lastVerifiedAt": "2026-12-05T09:00:03.744Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -247,7 +247,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-04T01:59:34.692Z",
+    "lastVerifiedAt": "2026-12-05T09:00:10.501Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -391,37 +391,6 @@
     "scope": "global"
   },
   {
-    "id": "co-191",
-    "name": "Convertros",
-    "githubOrg": "convertros",
-    "githubOrgUrl": "https://github.com/convertros",
-    "remoteokSlug": "convertros",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-11-29T08:57:25.685Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Appointment Setter",
-        "url": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
-        "tags": [
-          "education",
-          "marketing",
-          "sales",
-          "full time",
-          "non tech"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "scope": "global"
-  },
-  {
     "id": "co-192",
     "name": "EULER",
     "githubOrg": "",
@@ -438,14 +407,6 @@
         "url": "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
         "tags": [
           "sales"
-        ],
-        "location": "Worldwide"
-      },
-      {
-        "title": "Support Engineer",
-        "url": "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
-        "tags": [
-          "customer support"
         ],
         "location": "Worldwide"
       }
@@ -466,7 +427,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-04T02:16:20.429Z",
+    "lastVerifiedAt": "2026-12-05T09:00:16.666Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -489,7 +450,8 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
-    "scope": "global"
+    "scope": "global",
+    "verifiedAt": "2026-12-04T02:16:20.429Z"
   },
   {
     "id": "co-195",
@@ -625,6 +587,197 @@
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
     "website": "coefficientgiving.org",
+    "scope": "global"
+  },
+  {
+    "id": "co-199",
+    "name": "Healthie",
+    "githubOrg": "healthie",
+    "githubOrgUrl": "https://github.com/healthie",
+    "remoteokSlug": "healthie",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-05T09:16:05.682Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Staff Engineer, Mobile",
+        "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+        "tags": [
+          "programming"
+        ],
+        "location": "Worldwide"
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "website": "gethealthie.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-200",
+    "name": "Oscar Health",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "oscar-health",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-05T09:16:06.861Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Member & Provider Care Specialist",
+        "url": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
+        "tags": [
+          "programming"
+        ],
+        "location": "Worldwide"
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "hioscar.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-201",
+    "name": "Ramp",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "ramp",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-05T09:16:08.052Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Technical Consultant Business Central Mid Market",
+        "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+        "tags": [
+          "consulting",
+          "design",
+          "saas",
+          "embedded",
+          "sys admin",
+          "technical",
+          "customer support",
+          "testing",
+          "travel",
+          "accounting",
+          "finance",
+          "microsoft",
+          "exec",
+          "ops",
+          "legal",
+          "medical",
+          "recruiter",
+          "engineer",
+          "full time",
+          "digital nomad"
+        ]
+      },
+      {
+        "title": "Technical Consultant S 4HANA Enterprise",
+        "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+        "tags": [
+          "consulting",
+          "design",
+          "saas",
+          "embedded",
+          "sys admin",
+          "technical",
+          "customer support",
+          "testing",
+          "dev",
+          "travel",
+          "accounting",
+          "finance",
+          "exec",
+          "legal",
+          "medical",
+          "recruiter",
+          "engineer",
+          "full time",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "ramp.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-202",
+    "name": "Sermo",
+    "githubOrg": "sermo",
+    "githubOrgUrl": "https://github.com/sermo",
+    "remoteokSlug": "sermo",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-05T09:16:12.674Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "AI Marketer",
+        "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+        "tags": [
+          "marketing",
+          "ai",
+          "ads",
+          "automation engineering",
+          "Growth"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "website": "docs.google.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-203",
+    "name": "Freenome",
+    "githubOrg": "freenome",
+    "githubOrgUrl": "https://github.com/freenome",
+    "remoteokSlug": "freenome",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-05T09:16:14.542Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Staff Software Engineer",
+        "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+        "tags": [
+          "programming"
+        ],
+        "location": "Worldwide"
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "website": "freenome.com",
     "scope": "global"
   }
 ]
