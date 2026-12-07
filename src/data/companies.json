@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 6,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-06T08:49:51.486Z",
+    "lastVerifiedAt": "2026-12-07T09:46:10.652Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -64,11 +64,6 @@
       {
         "title": "UX Researcher",
         "url": "https://job-boards.greenhouse.io/xendit/jobs/7992382003",
-        "tags": []
-      },
-      {
-        "title": "VP, Customer Success and Support",
-        "url": "https://job-boards.greenhouse.io/xendit/jobs/8034243003",
         "tags": []
       }
     ],
@@ -153,7 +148,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-06T08:49:55.724Z",
+    "lastVerifiedAt": "2026-12-07T09:46:15.005Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -177,7 +172,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-06T08:50:11.238Z",
+    "lastVerifiedAt": "2026-12-07T09:46:30.863Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -212,7 +207,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-06T08:50:27.022Z",
+    "lastVerifiedAt": "2026-12-07T09:46:47.979Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -247,7 +242,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-06T08:50:33.178Z",
+    "lastVerifiedAt": "2026-12-07T09:46:54.283Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -391,41 +386,6 @@
     "scope": "global"
   },
   {
-    "id": "co-194",
-    "name": "Wordbank",
-    "githubOrg": "Wordbank",
-    "githubOrgUrl": "https://github.com/Wordbank",
-    "remoteokSlug": "wordbank",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-06T08:50:37.732Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Freelance AV QC Technician",
-        "url": "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
-        "tags": [
-          "sys admin",
-          "technical",
-          "marketing",
-          "design",
-          "video",
-          "finance",
-          "ops",
-          "digital nomad"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "scope": "global",
-    "verifiedAt": "2026-12-04T02:16:20.429Z"
-  },
-  {
     "id": "co-199",
     "name": "Healthie",
     "githubOrg": "healthie",
@@ -434,7 +394,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-06T08:50:44.723Z",
+    "lastVerifiedAt": "2026-12-07T09:47:04.829Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -557,69 +517,6 @@
     "scope": "global"
   },
   {
-    "id": "co-202",
-    "name": "Sermo",
-    "githubOrg": "sermo",
-    "githubOrgUrl": "https://github.com/sermo",
-    "remoteokSlug": "sermo",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-06T08:50:49.380Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "AI Marketer",
-        "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-        "tags": [
-          "marketing",
-          "ai",
-          "ads",
-          "automation engineering",
-          "Growth"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "website": "docs.google.com",
-    "scope": "global",
-    "verifiedAt": "2026-12-05T09:16:12.674Z"
-  },
-  {
-    "id": "co-203",
-    "name": "Freenome",
-    "githubOrg": "freenome",
-    "githubOrgUrl": "https://github.com/freenome",
-    "remoteokSlug": "freenome",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-06T08:50:50.996Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Staff Software Engineer",
-        "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
-        "tags": [
-          "programming"
-        ],
-        "location": "Worldwide"
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "website": "freenome.com",
-    "scope": "global",
-    "verifiedAt": "2026-12-05T09:16:14.542Z"
-  },
-  {
     "id": "co-204",
     "name": "Asana",
     "githubOrg": "Asana",
@@ -628,7 +525,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-06T09:06:21.026Z",
+    "lastVerifiedAt": "2026-12-07T09:47:18.770Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -646,7 +543,8 @@
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
     "website": "gem.com",
-    "scope": "global"
+    "scope": "global",
+    "verifiedAt": "2026-12-06T09:06:21.026Z"
   },
   {
     "id": "co-205",
@@ -671,6 +569,34 @@
           "medical",
           "part time"
         ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-206",
+    "name": "EULER",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "euler",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-07T10:03:19.929Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Product Manager",
+        "url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+        "tags": [
+          "product"
+        ],
+        "location": "Worldwide"
       }
     ],
     "verifiedMembers": [],
