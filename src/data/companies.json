@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 6,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-09T12:42:03.934Z",
+    "lastVerifiedAt": "2026-12-10T15:21:06.977Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -148,7 +148,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-09T12:42:08.298Z",
+    "lastVerifiedAt": "2026-12-10T15:21:11.660Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -172,7 +172,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-09T12:42:25.021Z",
+    "lastVerifiedAt": "2026-12-10T15:21:28.256Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -207,7 +207,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-09T12:42:42.221Z",
+    "lastVerifiedAt": "2026-12-10T15:21:45.116Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -242,7 +242,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-09T12:42:49.529Z",
+    "lastVerifiedAt": "2026-12-10T15:21:52.241Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -386,34 +386,6 @@
     "scope": "global"
   },
   {
-    "id": "co-206",
-    "name": "EULER",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "euler",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-07T10:03:19.929Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Product Manager",
-        "url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
-        "tags": [
-          "product"
-        ],
-        "location": "Worldwide"
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "scope": "global"
-  },
-  {
     "id": "co-207",
     "name": "SimSpace Corporation",
     "githubOrg": "",
@@ -498,6 +470,176 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-209",
+    "name": "Coconut",
+    "githubOrg": "coconut",
+    "githubOrgUrl": "https://github.com/coconut",
+    "remoteokSlug": "coconut",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-10T15:39:22.102Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "🏖️Affiliate Manager Sales Manager Job Code 179582160868857",
+        "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+        "tags": [
+          "dev",
+          "exec",
+          "technical",
+          "customer support",
+          "testing",
+          "marketing",
+          "web dev",
+          "video",
+          "api",
+          "microsoft",
+          "excel",
+          "sales",
+          "medical",
+          "recruiter",
+          "full time",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "scope": "global"
+  },
+  {
+    "id": "co-210",
+    "name": "Deblock",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "deblock",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-10T15:39:23.240Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Partnerships Manager",
+        "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+        "tags": [
+          "exec",
+          "finance",
+          "ruby",
+          "ads",
+          "mobile",
+          "marketing",
+          "golang"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-211",
+    "name": "Noventra Group Europe",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "noventra-group-europe",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-10T15:39:24.421Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Paid Media Specialist",
+        "url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
+        "tags": [
+          "marketing",
+          "ads",
+          "facebook ads",
+          "google ads"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "noventraeurope.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-212",
+    "name": "Duolingo",
+    "githubOrg": "duolingo",
+    "githubOrgUrl": "https://github.com/duolingo",
+    "remoteokSlug": "duolingo",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-10T15:39:30.838Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Telugu Localization Translator (Localization)",
+        "url": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
+        "tags": [
+          "other"
+        ],
+        "location": "Worldwide"
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "website": "drive.google.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-213",
+    "name": "HILLSIDE ASSETS LIMITED",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "hillside-assets-limited",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-10T15:39:31.979Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Entry Level Market Specialist ( Full Training Provide",
+        "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+        "tags": [
+          "other",
+          "crypto",
+          "finance",
+          "remote",
+          "remote work",
+          "analyst",
+          "web3",
+          "bitcoin"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "hillside-assets.com",
     "scope": "global"
   }
 ]
