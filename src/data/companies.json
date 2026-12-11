@@ -6,16 +6,11 @@
     "githubOrgUrl": "https://github.com/xendit",
     "remoteokSlug": "xendit",
     "industry": null,
-    "verifiedIndonesianCount": 6,
+    "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-10T15:21:06.977Z",
+    "lastVerifiedAt": "2026-12-11T16:20:45.119Z",
     "hasActiveJobs": true,
     "activeJobs": [
-      {
-        "title": "Customer Success Manager (ID/MY)",
-        "url": "https://job-boards.greenhouse.io/xendit/jobs/8201138003",
-        "tags": []
-      },
       {
         "title": "Product Director",
         "url": "https://job-boards.greenhouse.io/xendit/jobs/8204645003",
@@ -97,12 +92,6 @@
         "githubLogin": "ndyhrdy",
         "githubProfileUrl": "https://github.com/ndyhrdy",
         "locationRaw": "Makassar, Indonesia"
-      },
-      {
-        "id": "m-galihputera",
-        "githubLogin": "galihputera",
-        "githubProfileUrl": "https://github.com/galihputera",
-        "locationRaw": "Jakarta"
       }
     ],
     "jobSources": {
@@ -148,7 +137,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-10T15:21:11.660Z",
+    "lastVerifiedAt": "2026-12-11T16:20:49.535Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -172,7 +161,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-10T15:21:28.256Z",
+    "lastVerifiedAt": "2026-12-11T16:21:05.337Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -207,7 +196,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-10T15:21:45.116Z",
+    "lastVerifiedAt": "2026-12-11T16:21:21.378Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -242,7 +231,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-10T15:21:52.241Z",
+    "lastVerifiedAt": "2026-12-11T16:21:27.593Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -383,53 +372,6 @@
     "source": "remoteok",
     "watchlistReason": "no-org-found",
     "website": "lemon.io",
-    "scope": "global"
-  },
-  {
-    "id": "co-207",
-    "name": "SimSpace Corporation",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "simspace-corporation",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-08T12:08:09.684Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Senior Security Engineer AI and Cloud",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-        "tags": [
-          "infosec",
-          "design",
-          "sys admin",
-          "technical",
-          "customer support",
-          "dev",
-          "testing",
-          "marketing",
-          "exec",
-          "analyst",
-          "finance",
-          "cloud",
-          "git",
-          "api",
-          "senior",
-          "ops",
-          "legal",
-          "sales",
-          "medical",
-          "engineer",
-          "digital nomad"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
     "scope": "global"
   },
   {
@@ -587,7 +529,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-10T15:39:30.838Z",
+    "lastVerifiedAt": "2026-12-11T16:21:38.517Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -605,7 +547,8 @@
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
     "website": "drive.google.com",
-    "scope": "global"
+    "scope": "global",
+    "verifiedAt": "2026-12-10T15:39:30.838Z"
   },
   {
     "id": "co-213",
@@ -640,6 +583,267 @@
     "source": "remoteok",
     "watchlistReason": "no-org-found",
     "website": "hillside-assets.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-214",
+    "name": "D2B",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "d2b",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-11T16:37:49.963Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Business Operations & Admin Coordinator",
+        "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+        "tags": [
+          "hr",
+          "coordinator",
+          "customer support",
+          "marketing",
+          "accounting",
+          "payroll",
+          "finance",
+          "php",
+          "admin",
+          "exec",
+          "content writing",
+          "ops",
+          "sales",
+          "ecommerce",
+          "shopify"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-215",
+    "name": "Transfr",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "transfr",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-11T16:37:51.069Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Financial Analyst",
+        "url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
+        "tags": [
+          "analyst",
+          "saas",
+          "salesforce",
+          "education",
+          "customer support",
+          "marketing",
+          "controller",
+          "accounting",
+          "payroll",
+          "finance",
+          "video",
+          "exec",
+          "ops",
+          "excel",
+          "sales"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "transfrinc.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-216",
+    "name": "Turing Enterprise Inc.",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "turing-enterprise-inc",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-11T16:37:52.218Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Real Estate & Property Law Specialist",
+        "url": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
+        "tags": [
+          "education",
+          "finance",
+          "legal",
+          "non tech"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-217",
+    "name": "Hadley Designs",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "hadley-designs",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-11T16:37:53.351Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Amazon Marketplace Manager",
+        "url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+        "tags": [
+          "amazon",
+          "exec",
+          "marketing",
+          "virtual assistant",
+          "sales",
+          "ecommerce",
+          "full time"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-218",
+    "name": "Midstream Health",
+    "githubOrg": "midstream-health",
+    "githubOrgUrl": "https://github.com/midstream-health",
+    "remoteokSlug": "midstream-health",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-11T16:37:54.736Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Forward Deployed Product Manager New Verticals",
+        "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+        "tags": [
+          "product manager",
+          "exec",
+          "sys admin",
+          "dev",
+          "travel",
+          "finance",
+          "c",
+          "senior",
+          "ops",
+          "medical",
+          "engineer",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "scope": "global"
+  },
+  {
+    "id": "co-219",
+    "name": "Skydio",
+    "githubOrg": "Skydio",
+    "githubOrgUrl": "https://github.com/Skydio",
+    "remoteokSlug": "skydio",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-11T16:37:59.973Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Field Marketing Associate",
+        "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+        "tags": [
+          "infosec",
+          "technical",
+          "customer support",
+          "dev",
+          "marketing",
+          "travel",
+          "exec",
+          "finance",
+          "admin",
+          "ops",
+          "sales",
+          "golang",
+          "medical",
+          "full time",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "website": "skydio.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-220",
+    "name": "Expansion International",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "expansion-international",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-11T16:38:01.111Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Burmese speaking Interpreter",
+        "url": "https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816",
+        "tags": [
+          "sys admin",
+          "education",
+          "customer support",
+          "video",
+          "golang",
+          "medical",
+          "recruiter",
+          "full time",
+          "non tech"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
     "scope": "global"
   }
 ]
