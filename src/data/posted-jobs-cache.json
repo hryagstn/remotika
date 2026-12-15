@@ -53,7 +53,9 @@
     "title:salesforce engineer",
     "https://job-boards.greenhouse.io/xendit/jobs/8223111003",
     "title:senior merchant underwriting analyst",
-    "https://job-boards.greenhouse.io/xendit/jobs/8043813003"
+    "https://job-boards.greenhouse.io/xendit/jobs/8043813003",
+    "https://job-boards.greenhouse.io/xendit/jobs/8233825003",
+    "title:channel partnerships manager, singapore"
   ],
   "xendit": [
     "https://job-boards.greenhouse.io/xendit/jobs/7813420003",
@@ -109,7 +111,9 @@
     "title:salesforce engineer",
     "https://job-boards.greenhouse.io/xendit/jobs/8223111003",
     "title:senior merchant underwriting analyst",
-    "https://job-boards.greenhouse.io/xendit/jobs/8043813003"
+    "https://job-boards.greenhouse.io/xendit/jobs/8043813003",
+    "https://job-boards.greenhouse.io/xendit/jobs/8233825003",
+    "title:channel partnerships manager, singapore"
   ],
   "co-123": [
     "https://remoteOK.com/remote-jobs/remote-senior-react-full-stack-developer-lemon-io-1137475",
@@ -1393,5 +1397,29 @@
   "elation-health": [
     "https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
     "title:director, customer services"
+  ],
+  "co-222": [
+    "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
+    "title:cro manager e commerce â"
+  ],
+  "evolve-digital-gmbh": [
+    "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
+    "title:cro manager e commerce â"
+  ],
+  "co-223": [
+    "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+    "title:platform engineer"
+  ],
+  "kagi": [
+    "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+    "title:platform engineer"
+  ],
+  "co-224": [
+    "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+    "title:current openings"
+  ],
+  "remote-raven": [
+    "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+    "title:current openings"
   ]
 }

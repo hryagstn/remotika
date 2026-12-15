@@ -8,9 +8,14 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-14T15:35:16.407Z",
+    "lastVerifiedAt": "2026-12-15T20:17:25.877Z",
     "hasActiveJobs": true,
     "activeJobs": [
+      {
+        "title": "Channel Partnerships Manager, Singapore",
+        "url": "https://job-boards.greenhouse.io/xendit/jobs/8233825003",
+        "tags": []
+      },
       {
         "title": "Product Director",
         "url": "https://job-boards.greenhouse.io/xendit/jobs/8204645003",
@@ -53,7 +58,7 @@
       },
       {
         "title": "Strategic Account Manager",
-        "url": "https://job-boards.greenhouse.io/xendit/jobs/8043813003",
+        "url": "https://job-boards.greenhouse.io/xendit/jobs/7997856003",
         "tags": []
       },
       {
@@ -137,7 +142,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-14T15:35:21.101Z",
+    "lastVerifiedAt": "2026-12-15T20:17:30.328Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -161,7 +166,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-14T15:35:37.528Z",
+    "lastVerifiedAt": "2026-12-15T20:17:46.779Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -196,7 +201,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-14T15:35:56.285Z",
+    "lastVerifiedAt": "2026-12-15T20:18:04.375Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -231,7 +236,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-14T15:36:03.838Z",
+    "lastVerifiedAt": "2026-12-15T20:18:11.130Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -286,135 +291,6 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
-    "scope": "global"
-  },
-  {
-    "id": "co-210",
-    "name": "Deblock",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "deblock",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-10T15:39:23.240Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Partnerships Manager",
-        "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-        "tags": [
-          "exec",
-          "finance",
-          "ruby",
-          "ads",
-          "mobile",
-          "marketing",
-          "golang"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "scope": "global"
-  },
-  {
-    "id": "co-211",
-    "name": "Noventra Group Europe",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "noventra-group-europe",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-10T15:39:24.421Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Paid Media Specialist",
-        "url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
-        "tags": [
-          "marketing",
-          "ads",
-          "facebook ads",
-          "google ads"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "website": "noventraeurope.com",
-    "scope": "global"
-  },
-  {
-    "id": "co-212",
-    "name": "Duolingo",
-    "githubOrg": "duolingo",
-    "githubOrgUrl": "https://github.com/duolingo",
-    "remoteokSlug": "duolingo",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-14T15:36:17.020Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Telugu Localization Translator (Localization)",
-        "url": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
-        "tags": [
-          "other"
-        ],
-        "location": "Worldwide"
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "website": "drive.google.com",
-    "scope": "global",
-    "verifiedAt": "2026-12-10T15:39:30.838Z"
-  },
-  {
-    "id": "co-213",
-    "name": "HILLSIDE ASSETS LIMITED",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "hillside-assets-limited",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-10T15:39:31.979Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Entry Level Market Specialist ( Full Training Provide",
-        "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
-        "tags": [
-          "other",
-          "crypto",
-          "finance",
-          "remote",
-          "remote work",
-          "analyst",
-          "web3",
-          "bitcoin"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "website": "hillside-assets.com",
     "scope": "global"
   },
   {
@@ -625,7 +501,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-14T15:36:25.088Z",
+    "lastVerifiedAt": "2026-12-15T20:18:31.214Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -713,6 +589,101 @@
           "customer support"
         ],
         "location": "Worldwide"
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-222",
+    "name": "Evolve Digital GmbH",
+    "githubOrg": "evolve-digital-gmbh",
+    "githubOrgUrl": "https://github.com/evolve-digital-gmbh",
+    "remoteokSlug": "evolve-digital-gmbh",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-15T20:34:57.169Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "CRO Manager E Commerce Â",
+        "url": "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
+        "tags": [
+          "exec",
+          "design",
+          "hr",
+          "copywriting",
+          "ecommerce",
+          "marketing",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "website": "recruitee-main.s3.eu-central-1.amazonaws.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-223",
+    "name": "Kagi",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "kagi",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-15T20:34:58.291Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Platform Engineer",
+        "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+        "tags": [
+          "dev",
+          "engineer",
+          "programming",
+          "api"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-224",
+    "name": "Remote Raven",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "remote-raven",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-15T20:34:59.412Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Current Openings",
+        "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+        "tags": [
+          "design",
+          "customer support",
+          "accounting",
+          "marketing",
+          "digital nomad"
+        ]
       }
     ],
     "verifiedMembers": [],
