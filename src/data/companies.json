@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-15T20:17:25.877Z",
+    "lastVerifiedAt": "2026-12-16T12:20:06.408Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -58,7 +58,7 @@
       },
       {
         "title": "Strategic Account Manager",
-        "url": "https://job-boards.greenhouse.io/xendit/jobs/7997856003",
+        "url": "https://job-boards.greenhouse.io/xendit/jobs/8043813003",
         "tags": []
       },
       {
@@ -142,7 +142,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-15T20:17:30.328Z",
+    "lastVerifiedAt": "2026-12-16T12:20:10.693Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -166,7 +166,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-15T20:17:46.779Z",
+    "lastVerifiedAt": "2026-12-16T12:20:27.035Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -201,7 +201,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-15T20:18:04.375Z",
+    "lastVerifiedAt": "2026-12-16T12:20:44.593Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -236,7 +236,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-15T20:18:11.130Z",
+    "lastVerifiedAt": "2026-12-16T12:20:51.072Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -250,48 +250,6 @@
     "verifiedAt": "2026-06-21T09:23:16.817Z",
     "scope": "global",
     "headquarters": "Global Remote"
-  },
-  {
-    "id": "co-209",
-    "name": "Coconut",
-    "githubOrg": "coconut",
-    "githubOrgUrl": "https://github.com/coconut",
-    "remoteokSlug": "coconut",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-10T15:39:22.102Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "🏖️Affiliate Manager Sales Manager Job Code 179582160868857",
-        "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
-        "tags": [
-          "dev",
-          "exec",
-          "technical",
-          "customer support",
-          "testing",
-          "marketing",
-          "web dev",
-          "video",
-          "api",
-          "microsoft",
-          "excel",
-          "sales",
-          "medical",
-          "recruiter",
-          "full time",
-          "digital nomad"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "scope": "global"
   },
   {
     "id": "co-214",
@@ -490,84 +448,6 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
-    "scope": "global"
-  },
-  {
-    "id": "co-219",
-    "name": "Skydio",
-    "githubOrg": "Skydio",
-    "githubOrgUrl": "https://github.com/Skydio",
-    "remoteokSlug": "skydio",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-15T20:18:31.214Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Field Marketing Associate",
-        "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
-        "tags": [
-          "infosec",
-          "technical",
-          "customer support",
-          "dev",
-          "marketing",
-          "travel",
-          "exec",
-          "finance",
-          "admin",
-          "ops",
-          "sales",
-          "golang",
-          "medical",
-          "full time",
-          "digital nomad"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "website": "skydio.com",
-    "scope": "global",
-    "verifiedAt": "2026-12-11T16:37:59.973Z"
-  },
-  {
-    "id": "co-220",
-    "name": "Expansion International",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "expansion-international",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-11T16:38:01.111Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Burmese speaking Interpreter",
-        "url": "https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816",
-        "tags": [
-          "sys admin",
-          "education",
-          "customer support",
-          "video",
-          "golang",
-          "medical",
-          "recruiter",
-          "full time",
-          "non tech"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
     "scope": "global"
   },
   {
