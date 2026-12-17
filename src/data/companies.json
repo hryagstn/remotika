@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-16T12:20:06.408Z",
+    "lastVerifiedAt": "2026-12-17T07:12:44.754Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -59,11 +59,6 @@
       {
         "title": "Strategic Account Manager",
         "url": "https://job-boards.greenhouse.io/xendit/jobs/8043813003",
-        "tags": []
-      },
-      {
-        "title": "UX Researcher",
-        "url": "https://job-boards.greenhouse.io/xendit/jobs/7992382003",
         "tags": []
       }
     ],
@@ -142,7 +137,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-16T12:20:10.693Z",
+    "lastVerifiedAt": "2026-12-17T07:12:48.873Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -166,7 +161,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-16T12:20:27.035Z",
+    "lastVerifiedAt": "2026-12-17T07:13:04.917Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -201,7 +196,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-16T12:20:44.593Z",
+    "lastVerifiedAt": "2026-12-17T07:13:23.575Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -236,7 +231,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-16T12:20:51.072Z",
+    "lastVerifiedAt": "2026-12-17T07:13:29.452Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -250,89 +245,6 @@
     "verifiedAt": "2026-06-21T09:23:16.817Z",
     "scope": "global",
     "headquarters": "Global Remote"
-  },
-  {
-    "id": "co-214",
-    "name": "D2B",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "d2b",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-11T16:37:49.963Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Business Operations & Admin Coordinator",
-        "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-        "tags": [
-          "hr",
-          "coordinator",
-          "customer support",
-          "marketing",
-          "accounting",
-          "payroll",
-          "finance",
-          "php",
-          "admin",
-          "exec",
-          "content writing",
-          "ops",
-          "sales",
-          "ecommerce",
-          "shopify"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "scope": "global"
-  },
-  {
-    "id": "co-215",
-    "name": "Transfr",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "transfr",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-11T16:37:51.069Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Financial Analyst",
-        "url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
-        "tags": [
-          "analyst",
-          "saas",
-          "salesforce",
-          "education",
-          "customer support",
-          "marketing",
-          "controller",
-          "accounting",
-          "payroll",
-          "finance",
-          "video",
-          "exec",
-          "ops",
-          "excel",
-          "sales"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "website": "transfrinc.com",
-    "scope": "global"
   },
   {
     "id": "co-216",
@@ -360,16 +272,6 @@
           "full time",
           "digital nomad"
         ]
-      },
-      {
-        "title": "Real Estate & Property Law Specialist",
-        "url": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
-        "tags": [
-          "education",
-          "finance",
-          "legal",
-          "non tech"
-        ]
       }
     ],
     "verifiedMembers": [],
@@ -377,77 +279,6 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "no-org-found",
-    "scope": "global"
-  },
-  {
-    "id": "co-217",
-    "name": "Hadley Designs",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "hadley-designs",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-11T16:37:53.351Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Amazon Marketplace Manager",
-        "url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
-        "tags": [
-          "amazon",
-          "exec",
-          "marketing",
-          "virtual assistant",
-          "sales",
-          "ecommerce",
-          "full time"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "scope": "global"
-  },
-  {
-    "id": "co-218",
-    "name": "Midstream Health",
-    "githubOrg": "midstream-health",
-    "githubOrgUrl": "https://github.com/midstream-health",
-    "remoteokSlug": "midstream-health",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-11T16:37:54.736Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Forward Deployed Product Manager New Verticals",
-        "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
-        "tags": [
-          "product manager",
-          "exec",
-          "sys admin",
-          "dev",
-          "travel",
-          "finance",
-          "c",
-          "senior",
-          "ops",
-          "medical",
-          "engineer",
-          "digital nomad"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
     "scope": "global"
   },
   {
