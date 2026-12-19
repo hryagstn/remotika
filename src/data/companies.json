@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-18T06:31:38.067Z",
+    "lastVerifiedAt": "2026-12-19T06:08:58.724Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -137,7 +137,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-18T06:31:42.290Z",
+    "lastVerifiedAt": "2026-12-19T06:09:02.975Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -161,7 +161,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-18T06:31:58.052Z",
+    "lastVerifiedAt": "2026-12-19T06:09:18.864Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -196,7 +196,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-18T06:32:16.118Z",
+    "lastVerifiedAt": "2026-12-19T06:09:34.935Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -231,7 +231,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-18T06:32:21.958Z",
+    "lastVerifiedAt": "2026-12-19T06:09:41.051Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -311,25 +311,62 @@
     "scope": "global"
   },
   {
-    "id": "co-224",
-    "name": "Remote Raven",
+    "id": "co-225",
+    "name": "Prointegrate",
     "githubOrg": "",
     "githubOrgUrl": "",
-    "remoteokSlug": "remote-raven",
+    "remoteokSlug": "prointegrate",
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-15T20:34:59.412Z",
+    "lastVerifiedAt": "2026-12-19T06:25:23.568Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
-        "title": "Current Openings",
-        "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+        "title": "Firearms and Ammunition Specialist",
+        "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
         "tags": [
+          "hr",
+          "education",
+          "technical",
+          "customer support",
+          "testing",
+          "assembly",
+          "content writing",
+          "ops"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-226",
+    "name": "NinjaOne",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "ninjaone",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-19T06:25:24.714Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Senior Software Engineer AI Enablement",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+        "tags": [
+          "dev",
           "design",
           "customer support",
-          "accounting",
-          "marketing",
+          "exec",
+          "senior",
+          "ops",
+          "engineer",
           "digital nomad"
         ]
       }
@@ -339,6 +376,38 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-227",
+    "name": "garden3d",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "garden3d",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-19T06:25:25.852Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Head of Marketing & Communications",
+        "url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+        "tags": [
+          "senior",
+          "marketing",
+          "design",
+          "full time",
+          "content writing"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "garden3d.notion.site",
     "scope": "global"
   }
 ]
