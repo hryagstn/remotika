@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-20T06:13:51.956Z",
+    "lastVerifiedAt": "2026-12-21T07:13:07.959Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -137,7 +137,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-20T06:13:56.061Z",
+    "lastVerifiedAt": "2026-12-21T07:13:11.979Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -161,7 +161,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-20T06:14:11.711Z",
+    "lastVerifiedAt": "2026-12-21T07:13:27.664Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -196,7 +196,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-20T06:14:27.861Z",
+    "lastVerifiedAt": "2026-12-21T07:13:44.144Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -231,7 +231,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-20T06:14:33.827Z",
+    "lastVerifiedAt": "2026-12-21T07:13:49.940Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -388,7 +388,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-20T06:30:03.522Z",
+    "lastVerifiedAt": "2026-12-21T07:14:01.728Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -406,6 +406,7 @@
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
     "website": "drive.google.com",
-    "scope": "global"
+    "scope": "global",
+    "verifiedAt": "2026-12-20T06:30:03.522Z"
   }
 ]
