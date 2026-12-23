@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-22T07:30:47.370Z",
+    "lastVerifiedAt": "2026-12-23T07:11:24.106Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -132,7 +132,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-22T07:30:51.753Z",
+    "lastVerifiedAt": "2026-12-23T07:11:28.286Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -156,7 +156,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-22T07:31:08.513Z",
+    "lastVerifiedAt": "2026-12-23T07:11:44.350Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -191,7 +191,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-22T07:31:26.284Z",
+    "lastVerifiedAt": "2026-12-23T07:12:00.518Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -226,7 +226,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-22T07:31:32.656Z",
+    "lastVerifiedAt": "2026-12-23T07:12:06.819Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -240,106 +240,6 @@
     "verifiedAt": "2026-06-21T09:23:16.817Z",
     "scope": "global",
     "headquarters": "Global Remote"
-  },
-  {
-    "id": "co-225",
-    "name": "Prointegrate",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "prointegrate",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-19T06:25:23.568Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Firearms and Ammunition Specialist",
-        "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
-        "tags": [
-          "hr",
-          "education",
-          "technical",
-          "customer support",
-          "testing",
-          "assembly",
-          "content writing",
-          "ops"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "scope": "global"
-  },
-  {
-    "id": "co-226",
-    "name": "NinjaOne",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "ninjaone",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-19T06:25:24.714Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Senior Software Engineer AI Enablement",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-        "tags": [
-          "dev",
-          "design",
-          "customer support",
-          "exec",
-          "senior",
-          "ops",
-          "engineer",
-          "digital nomad"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "scope": "global"
-  },
-  {
-    "id": "co-227",
-    "name": "garden3d",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "garden3d",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-19T06:25:25.852Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Head of Marketing & Communications",
-        "url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
-        "tags": [
-          "senior",
-          "marketing",
-          "design",
-          "full time",
-          "content writing"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "website": "garden3d.notion.site",
-    "scope": "global"
   },
   {
     "id": "co-228",
@@ -375,36 +275,6 @@
     "scope": "global"
   },
   {
-    "id": "co-229",
-    "name": "Duolingo",
-    "githubOrg": "duolingo",
-    "githubOrgUrl": "https://github.com/duolingo",
-    "remoteokSlug": "duolingo",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-22T07:31:45.896Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Licensing Coordinator (Contractor)",
-        "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
-        "tags": [
-          "sales"
-        ],
-        "location": "Worldwide"
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "website": "drive.google.com",
-    "scope": "global",
-    "verifiedAt": "2026-12-20T06:30:03.522Z"
-  },
-  {
     "id": "co-230",
     "name": "Freenome",
     "githubOrg": "freenome",
@@ -413,7 +283,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-22T07:48:35.806Z",
+    "lastVerifiedAt": "2026-12-23T07:12:20.905Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -431,6 +301,41 @@
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
     "website": "freenome.com",
+    "scope": "global",
+    "verifiedAt": "2026-12-22T07:48:35.806Z"
+  },
+  {
+    "id": "co-231",
+    "name": "Pavago",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "pavago",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-23T07:28:38.412Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Loan Coordinator",
+        "url": "https://remoteOK.com/remote-jobs/remote-loan-coordinator-pavago-1139364",
+        "tags": [
+          "salesforce",
+          "recruiter",
+          "coordinator",
+          "video",
+          "finance",
+          "exec",
+          "ops",
+          "full time"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
     "scope": "global"
   }
 ]
