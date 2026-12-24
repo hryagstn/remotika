@@ -8,12 +8,17 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-23T07:11:24.106Z",
+    "lastVerifiedAt": "2026-12-24T07:22:28.749Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
         "title": "Channel Partnerships Manager, Singapore",
         "url": "https://job-boards.greenhouse.io/xendit/jobs/8233825003",
+        "tags": []
+      },
+      {
+        "title": "IT Operations Lead",
+        "url": "https://job-boards.greenhouse.io/xendit/jobs/8242299003",
         "tags": []
       },
       {
@@ -132,7 +137,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-23T07:11:28.286Z",
+    "lastVerifiedAt": "2026-12-24T07:22:32.882Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -156,7 +161,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-23T07:11:44.350Z",
+    "lastVerifiedAt": "2026-12-24T07:22:48.863Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -191,7 +196,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-23T07:12:00.518Z",
+    "lastVerifiedAt": "2026-12-24T07:23:05.470Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -226,7 +231,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-23T07:12:06.819Z",
+    "lastVerifiedAt": "2026-12-24T07:23:12.228Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -242,39 +247,6 @@
     "headquarters": "Global Remote"
   },
   {
-    "id": "co-228",
-    "name": "Cloudbeds",
-    "githubOrg": "cloudbeds",
-    "githubOrgUrl": "https://github.com/cloudbeds",
-    "remoteokSlug": "cloudbeds",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-20T06:29:57.348Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Advanced Support Lead",
-        "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
-        "tags": [
-          "technical",
-          "customer support",
-          "dev",
-          "exec",
-          "ops",
-          "engineer",
-          "digital nomad"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "org-found-zero-match",
-    "scope": "global"
-  },
-  {
     "id": "co-230",
     "name": "Freenome",
     "githubOrg": "freenome",
@@ -283,7 +255,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-23T07:12:20.905Z",
+    "lastVerifiedAt": "2026-12-24T07:23:15.033Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -336,6 +308,36 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-232",
+    "name": "Awe Inspired",
+    "githubOrg": "Awe-Inspired",
+    "githubOrgUrl": "https://github.com/Awe-Inspired",
+    "remoteokSlug": "awe-inspired",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-24T07:39:15.864Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Video Editor",
+        "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+        "tags": [
+          "design",
+          "video",
+          "social media",
+          "ecommerce"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
     "scope": "global"
   }
 ]
