@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-25T07:39:00.772Z",
+    "lastVerifiedAt": "2026-12-26T07:13:31.905Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -137,7 +137,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-25T07:39:04.696Z",
+    "lastVerifiedAt": "2026-12-26T07:13:36.253Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -161,7 +161,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-25T07:39:20.657Z",
+    "lastVerifiedAt": "2026-12-26T07:13:52.301Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -196,7 +196,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-25T07:39:36.934Z",
+    "lastVerifiedAt": "2026-12-26T07:14:10.020Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -231,7 +231,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-25T07:39:43.492Z",
+    "lastVerifiedAt": "2026-12-26T07:14:16.366Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -245,40 +245,6 @@
     "verifiedAt": "2026-06-21T09:23:16.817Z",
     "scope": "global",
     "headquarters": "Global Remote"
-  },
-  {
-    "id": "co-231",
-    "name": "Pavago",
-    "githubOrg": "",
-    "githubOrgUrl": "",
-    "remoteokSlug": "pavago",
-    "industry": null,
-    "verifiedIndonesianCount": 0,
-    "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-23T07:28:38.412Z",
-    "hasActiveJobs": true,
-    "activeJobs": [
-      {
-        "title": "Loan Coordinator",
-        "url": "https://remoteOK.com/remote-jobs/remote-loan-coordinator-pavago-1139364",
-        "tags": [
-          "salesforce",
-          "recruiter",
-          "coordinator",
-          "video",
-          "finance",
-          "exec",
-          "ops",
-          "full time"
-        ]
-      }
-    ],
-    "verifiedMembers": [],
-    "headquarters": "Global Remote",
-    "status": "watchlist",
-    "source": "remoteok",
-    "watchlistReason": "no-org-found",
-    "scope": "global"
   },
   {
     "id": "co-232",
@@ -365,7 +331,8 @@
         "tags": [
           "sales",
           "customer support",
-          "virtual assistant"
+          "virtual assistant",
+          "admin"
         ]
       }
     ],
@@ -386,7 +353,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-25T07:55:09.682Z",
+    "lastVerifiedAt": "2026-12-26T07:14:24.482Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -416,6 +383,7 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
-    "scope": "global"
+    "scope": "global",
+    "verifiedAt": "2026-12-25T07:55:09.682Z"
   }
 ]
