@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 5,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-26T07:13:31.905Z",
+    "lastVerifiedAt": "2026-12-27T07:07:04.445Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -137,7 +137,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-26T07:13:36.253Z",
+    "lastVerifiedAt": "2026-12-27T07:07:08.517Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -161,7 +161,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-26T07:13:52.301Z",
+    "lastVerifiedAt": "2026-12-27T07:07:24.057Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -196,7 +196,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-26T07:14:10.020Z",
+    "lastVerifiedAt": "2026-12-27T07:07:40.624Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -231,7 +231,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-26T07:14:16.366Z",
+    "lastVerifiedAt": "2026-12-27T07:07:46.648Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -353,7 +353,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-26T07:14:24.482Z",
+    "lastVerifiedAt": "2026-12-27T07:07:53.718Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -385,5 +385,84 @@
     "watchlistReason": "org-found-zero-match",
     "scope": "global",
     "verifiedAt": "2026-12-25T07:55:09.682Z"
+  },
+  {
+    "id": "co-236",
+    "name": "Oportun",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "oportun",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-27T07:22:59.720Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Staff Machine Learning Scientist (R14406)",
+        "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+        "tags": [
+          "product"
+        ],
+        "location": "Worldwide"
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "website": "oportun.com",
+    "scope": "global"
+  },
+  {
+    "id": "co-237",
+    "name": "SkyCell AG",
+    "githubOrg": "SkyCell-AG",
+    "githubOrgUrl": "https://github.com/SkyCell-AG",
+    "remoteokSlug": "skycell-ag",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-27T07:23:03.892Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Full Stack Software Engineer",
+        "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+        "tags": [
+          "full stack",
+          "dev",
+          "design",
+          "react",
+          "front end",
+          "infosec",
+          "docker",
+          "technical",
+          "customer support",
+          "testing",
+          "marketing",
+          "quality assurance",
+          "finance",
+          "java",
+          "postgres",
+          "typescript",
+          "api",
+          "ops",
+          "sys admin",
+          "medical",
+          "engineer",
+          "backend",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "org-found-zero-match",
+    "website": "skycell.ch",
+    "scope": "global"
   }
 ]
