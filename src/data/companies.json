@@ -6,9 +6,9 @@
     "githubOrgUrl": "https://github.com/xendit",
     "remoteokSlug": "xendit",
     "industry": null,
-    "verifiedIndonesianCount": 5,
+    "verifiedIndonesianCount": 6,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-28T08:01:07.757Z",
+    "lastVerifiedAt": "2026-12-29T08:17:00.515Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -88,6 +88,12 @@
         "locationRaw": "Indonesia"
       },
       {
+        "id": "m-azaky",
+        "githubLogin": "azaky",
+        "githubProfileUrl": "https://github.com/azaky",
+        "locationRaw": "Jakarta, Indonesia"
+      },
+      {
         "id": "m-ndyhrdy",
         "githubLogin": "ndyhrdy",
         "githubProfileUrl": "https://github.com/ndyhrdy",
@@ -137,7 +143,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-28T08:01:12.113Z",
+    "lastVerifiedAt": "2026-12-29T08:17:04.809Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -161,7 +167,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-28T08:01:27.658Z",
+    "lastVerifiedAt": "2026-12-29T08:17:21.442Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -196,7 +202,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-28T08:01:43.789Z",
+    "lastVerifiedAt": "2026-12-29T08:17:38.808Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -231,7 +237,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-28T08:01:50.376Z",
+    "lastVerifiedAt": "2026-12-29T08:17:45.292Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -264,8 +270,8 @@
         "tags": [
           "design",
           "video",
-          "social media",
-          "ecommerce"
+          "ecommerce",
+          "social media"
         ]
       }
     ],
@@ -326,13 +332,19 @@
     "hasActiveJobs": true,
     "activeJobs": [
       {
-        "title": "Work from Home CSR Needed Urgently $6k Monthly",
-        "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+        "title": "$6K Monthly Customer Service Agent",
+        "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
         "tags": [
-          "sales",
           "customer support",
+          "sales",
           "virtual assistant",
-          "admin"
+          "admin",
+          "marketing",
+          "finance",
+          "exec",
+          "full time",
+          "accounting",
+          "front end"
         ]
       }
     ],
@@ -353,7 +365,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-28T08:01:58.077Z",
+    "lastVerifiedAt": "2026-12-29T08:17:53.804Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -424,7 +436,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-28T08:02:03.325Z",
+    "lastVerifiedAt": "2026-12-29T08:17:59.462Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
