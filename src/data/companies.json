@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 6,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-29T08:17:00.515Z",
+    "lastVerifiedAt": "2026-12-30T07:51:52.035Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -88,16 +88,16 @@
         "locationRaw": "Indonesia"
       },
       {
-        "id": "m-azaky",
-        "githubLogin": "azaky",
-        "githubProfileUrl": "https://github.com/azaky",
-        "locationRaw": "Jakarta, Indonesia"
-      },
-      {
         "id": "m-ndyhrdy",
         "githubLogin": "ndyhrdy",
         "githubProfileUrl": "https://github.com/ndyhrdy",
         "locationRaw": "Makassar, Indonesia"
+      },
+      {
+        "id": "m-azaky",
+        "githubLogin": "azaky",
+        "githubProfileUrl": "https://github.com/azaky",
+        "locationRaw": "Jakarta, Indonesia"
       }
     ],
     "jobSources": {
@@ -143,7 +143,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-29T08:17:04.809Z",
+    "lastVerifiedAt": "2026-12-30T07:51:56.118Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -167,7 +167,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-29T08:17:21.442Z",
+    "lastVerifiedAt": "2026-12-30T07:52:11.851Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -202,7 +202,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-29T08:17:38.808Z",
+    "lastVerifiedAt": "2026-12-30T07:52:28.824Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -237,7 +237,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-29T08:17:45.292Z",
+    "lastVerifiedAt": "2026-12-30T07:52:34.797Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -365,7 +365,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-29T08:17:53.804Z",
+    "lastVerifiedAt": "2026-12-30T07:52:42.489Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -436,7 +436,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-29T08:17:59.462Z",
+    "lastVerifiedAt": "2026-12-30T07:52:47.815Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
