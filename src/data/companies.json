@@ -8,7 +8,7 @@
     "industry": null,
     "verifiedIndonesianCount": 6,
     "label": "Established",
-    "lastVerifiedAt": "2026-12-30T07:51:52.035Z",
+    "lastVerifiedAt": "2026-12-31T07:55:56.661Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -143,7 +143,7 @@
     "industry": "PT Rekayasa Solverindo (REKSOLINDO) has provided practical material engineering solutions for industries across Indonesia since 2005.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-30T07:51:56.118Z",
+    "lastVerifiedAt": "2026-12-31T07:56:00.736Z",
     "verifiedAt": "2026-09-30T11:39:29.952Z",
     "hasActiveJobs": false,
     "activeJobs": [],
@@ -167,7 +167,7 @@
     "industry": "NVIDIA Technologies for game and application developers",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-30T07:52:11.851Z",
+    "lastVerifiedAt": "2026-12-31T07:56:16.155Z",
     "hasActiveJobs": false,
     "headquarters": "Santa Clara, CA",
     "foundationYear": "1993",
@@ -202,7 +202,7 @@
     "industry": "We are passionate about making the web a better place.",
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-30T07:52:28.824Z",
+    "lastVerifiedAt": "2026-12-31T07:56:32.685Z",
     "hasActiveJobs": false,
     "headquarters": "Worldwide",
     "foundationYear": "2005",
@@ -237,7 +237,7 @@
     "industry": null,
     "verifiedIndonesianCount": 1,
     "label": "Confirmed",
-    "lastVerifiedAt": "2026-12-30T07:52:34.797Z",
+    "lastVerifiedAt": "2026-12-31T07:56:38.807Z",
     "hasActiveJobs": false,
     "activeJobs": [],
     "verifiedMembers": [
@@ -365,7 +365,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-30T07:52:42.489Z",
+    "lastVerifiedAt": "2026-12-31T07:56:46.856Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -436,7 +436,7 @@
     "industry": null,
     "verifiedIndonesianCount": 0,
     "label": "Watchlist",
-    "lastVerifiedAt": "2026-12-30T07:52:47.815Z",
+    "lastVerifiedAt": "2026-12-31T07:56:51.818Z",
     "hasActiveJobs": true,
     "activeJobs": [
       {
@@ -513,6 +513,100 @@
     "status": "watchlist",
     "source": "remoteok",
     "watchlistReason": "org-found-zero-match",
+    "scope": "global"
+  },
+  {
+    "id": "co-239",
+    "name": "Fundingo",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "fundingo",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-31T08:12:25.114Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Lead Salesforce Developer",
+        "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+        "tags": [
+          "salesforce",
+          "dev",
+          "design",
+          "infosec",
+          "education",
+          "consulting",
+          "technical",
+          "customer support",
+          "testing",
+          "web dev",
+          "accounting",
+          "finance",
+          "cloud",
+          "git",
+          "api",
+          "admin",
+          "exec",
+          "ops",
+          "sales",
+          "golang",
+          "engineer",
+          "full time",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
+    "scope": "global"
+  },
+  {
+    "id": "co-240",
+    "name": "Neuroscale AI",
+    "githubOrg": "",
+    "githubOrgUrl": "",
+    "remoteokSlug": "neuroscale-ai",
+    "industry": null,
+    "verifiedIndonesianCount": 0,
+    "label": "Watchlist",
+    "lastVerifiedAt": "2026-12-31T08:12:26.234Z",
+    "hasActiveJobs": true,
+    "activeJobs": [
+      {
+        "title": "Founding Software Engineer",
+        "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+        "tags": [
+          "dev",
+          "design",
+          "saas",
+          "react",
+          "redis",
+          "hr",
+          "sys admin",
+          "infosec",
+          "exec",
+          "technical",
+          "recruiter",
+          "customer support",
+          "marketing",
+          "web dev",
+          "javascript",
+          "typescript",
+          "api",
+          "engineer",
+          "digital nomad"
+        ]
+      }
+    ],
+    "verifiedMembers": [],
+    "headquarters": "Global Remote",
+    "status": "watchlist",
+    "source": "remoteok",
+    "watchlistReason": "no-org-found",
     "scope": "global"
   }
 ]
